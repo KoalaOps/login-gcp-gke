@@ -55,6 +55,7 @@ runs:
       with:
         credentials_json: ${{ inputs.credentials_json }}
         workload_identity_provider: ${{ inputs.workload_identity_provider }}
+        token_format: "access_token"
         service_account: ${{ inputs.service_account }}
         project_id: ${{ inputs.project_id }}
     
